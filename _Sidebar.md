@@ -1,2 +1,2 @@
 websiteme git :
-[sedat bilece](sedatbilece.xyz)
+[sedat bilece](www.sedatbilece.xyz)
